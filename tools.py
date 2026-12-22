@@ -144,7 +144,7 @@ def run_theharvester(domain: str):
         return "Invalid domain format."
 
     domain = domain.strip().lower()
-    report_dir = Path("/Users/dr.saeedhamadalhassani/theHarvester")
+    report_dir = Path("/Path/theHarvester")
     report_dir.mkdir(exist_ok=True)
     report_name = report_dir / f"harvester_{domain}"
     
@@ -165,7 +165,7 @@ def run_blackbird(email=None, username=None):
             cmd, 
             capture_output=True, 
             text=True, 
-            cwd="/Users/dr.saeedhamadalhassani/blackbird"
+            cwd="/pathfile/blackbird"
         )
         return _res.stdout + _res.stderr
     except FileNotFoundError:
@@ -175,9 +175,9 @@ def exiftool(pic_path): # pic investigation + extract the metadata from the imag
     return run_command(['exiftool', pic_path])
 
 def fsociety_tool():
-    fsociety_dir = Path("/Users/dr.saeedhamadalhassani/fsociety-env")
+    fsociety_dir = Path("/pathfile /fsociety-env")
     fsociety_bin = fsociety_dir / "venv/bin/fsociety"
-    classic_script = Path("/Users/dr.saeedhamadalhassani/fsociety/fsociety.py")
+    classic_script = Path("/Upathfile/fsociety/fsociety.py")
 
     if classic_script.exists():
         subprocess.run([sys.executable, str(classic_script)], cwd=str(classic_script.parent))
@@ -366,14 +366,14 @@ if __name__ == "__main__":
 #     domain = domain.strip().lower()
 
 #     # Create a directory for investigation reports
-#     report_dir = Path("/Users/dr.saeedhamadalhassani/theHarvester")
+#     report_dir = Path("/path_file/theHarvester")
 #     report_dir.mkdir(exist_ok=True)
 
 #     report_name = report_dir / f"harvester_{domain}"
 
 #     # command = [
 #     #     "uv", "run", "--directory",
-#     #     "/Users/dr.saeedhamadalhassani/theHarvester",
+#     #     "/path_file /theHarvester",
 #     #     "theHarvester",
 #     #     "-d", domain,
 #     #     "-b", "crtsh,certspotter",
@@ -386,73 +386,5 @@ if __name__ == "__main__":
 # #Blackbird tool from OSINT for email and username scanning and investigation  
 
 
-# skwgxz4cykcwwuhc86l7ob1kd
-# uzwoeoml4zzq9c2o1kwx0oqhp
-# 0xeyhzccxnc7k4jct2rq4chl0
-# usqs6cdz3d4skuhiw10ly8v3c
-# wr719jdmpf9yxpxp19ned3gou
-# 83xtpx4b619ldp4r09gvm503p
-# h8a0h5d1n2chp57lusko7ouwd
-# nqyezgxhpeidi3jr45pyw2uek
-# hvo3ixhyruh88pugk8szicbay
-# jospr791lh15wdwve44j8sxl6
-# acnvu01uft15ipne8yk8pto25
-# f9f6tlysj8avul6j7fmcozez0
-# luirh1lq302t4a2bhmbycfbyp
-# mcjg2lldhiqx5w1xsevpplz5m
-# np9bbp9b4qmrwhode14j78ctd
-# 9m0j6vyuiflppdkorzre4uwob
-# yk1tafr2uz59f6w8h9igo03ie
-# mb0ptuh7ut9l5accm4ljy95zb
-# o72e7pj1t15ir1qfu6uekboho
-# tx5vtl9r6204mh4ycffbdvp4n
-# rzbm9xrmb5aiy5swuu6dfcfdo
-# t8iqwht45d53h5kf9arqk3nax
-# d8at5crf98sjoyz2ed6fujc54
-# nkjgm7c9x4xu0zgy4x572i7rm
-# rcsac69ulmnu45uhwy6pdyfxr
-# oapfvetalifymia1ysg7s5ftb
-# uitwnrjsf5gbn3rlhgzupjjyo
-# kbot3x2s5dpnuptz2wysjwxld
-# vimkn7cts07nobhjsdnlrqwma
-# merjhqf20y7fsp7f2abdrakbu
-# hrx3z773pmzgs3i293a0k0t8a
-# u9cv0r6nv7gzkx6182gbgszc7
-# vd2ntxl39v1y9xghztu0v8am4
-# n2n3qfhrllcmf64d7pini2tn8
-# 5jqlzu4g2ckw6z3xjbt11qf9u
-# y3jm6gdmyhxui29ioi8s06d6q
-# d82ptcjk68ctzzco0zx2tkpfx
-# gwphpw0ztlx2dzu16uy5x7vcn
-# idqpakna7cjfz10gr9oqxdu6j
-# jwdg69vrxolbcwib700pxdwti
-# tz2v6ejv2wq46mk10dhqecaoj
-# uehzk4bqlads6rj4lpmisqvt8
-# jrjc0z305itwqpuxmr3aukp6z
-# 4yfv51ykjsijb9ua8xlg175ow
-# qx7zg5qaefxj09wxi6fgaebcw
-# kjhfcwbdul1xmhbn10ac3v71x
-# 442e6hj2cdl18t0esl18e0chq
-# pl0u12noni7sqg241hbchve0o
-# 1rfrbmp447sn13t0a3t6f1s6k
-# 98crhetgkm9rsumkm34y25wux
-# zpwe416oekh582i9krztt10fd
-# yty1jzmonkp228fckmpkxpjsl
-# dql0mplq9kmn9e4w7nobrpm5s
-# f6t3mq21gs09jkc1xr88z71oh
-# zehm3zeysqwch3mpvznk2zovt
-# inzswqhxizpowk0acxxatzu4g
-# tsbjznlrhas84z7gw2k6ojps0
-# dwb2e2zy3i1hjtbhfpqzjt8tu
-# zrbu6n8zqx9w0teqmgycb57dd
-# p3i45u8au8xu5ul85de8t7nck
-# 5ypbbagbng91xo2sap4cqwznb
-# pb0ru8z2xehgpvfbqwfg78hyl
-# x8mc0pf7ge0qwq1dbpqi11fya
-# to23288xtapmyvwsk0n7wfx4e
-# pmed6va6vm6wdlee46ui7pj3t
-# 5clbymq6ixhofdz0f9izlcwqr
-# lmreo7o9ato423st88vjttgol
 
-# Total reclaimed space: 27.12GB
 
